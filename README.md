@@ -11,6 +11,13 @@
 
 Small dev multi-tool: JSON pretty/validate, Base64 enc/dec, JWT decode, UUID, hashes, epoch↔date, regex test. Reads the argument, or stdin if omitted. Stdlib only.
 
+## Screenshot
+
+<!-- Add a screenshot at docs/screenshot.png, then uncomment:
+<p align="center"><img src="docs/screenshot.png" alt="DevPad screenshot" width="640"></p>
+-->
+_Screenshot coming soon._
+
 ## Installation
 
 Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
