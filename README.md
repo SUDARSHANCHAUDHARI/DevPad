@@ -11,6 +11,15 @@
 
 Small dev multi-tool: JSON pretty/validate, Base64 enc/dec, JWT decode, UUID, hashes, epoch↔date, regex test. Reads the argument, or stdin if omitted. Stdlib only.
 
+## Installation
+
+Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
+
+```bash
+git clone https://github.com/SUDARSHANCHAUDHARI/DevPad.git
+cd DevPad
+```
+
 ## Usage
 
 ```bash
@@ -27,6 +36,10 @@ python3 dev_pad.py --about
 ## Requirements
 
 - Python 3 (standard library only — no dependencies)
+
+## Tools catalog
+
+Part of the private [SudarshanTechLabs Tools Catalog](https://github.com/SUDARSHANCHAUDHARI/ToolsCatalog), which tracks related utilities and portfolio readiness.
 
 ## About
 
